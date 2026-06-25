@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+exports/
+backups/
+data/*.db
